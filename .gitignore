@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.venv/
+venv/
+env/
+.env
+
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Training outputs and generated comparison artifacts
+results*/
+*.pt
+*.pth
+*.npz
+
+# Extra local datasets not used by the current training entry point
+0-30机翼*/
+0-10机翼变换轮廓/
+
+# Generated figures
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
